@@ -171,7 +171,7 @@ function criarCard(item, tipo){
 
 
             <img
-                src="${item.imagem}"
+                src="${item.imagem}" onerror="this.onerror=null;this.src='poster-placeholder.svg';"
                 alt="${item.titulo}"
             >
 

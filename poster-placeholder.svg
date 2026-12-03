@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" role="img" aria-label="Pôster indisponível">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26070a"/><stop offset="1" stop-color="#080808"/></linearGradient></defs>
+  <rect width="360" height="520" fill="url(#g)"/>
+  <rect x="24" y="24" width="312" height="472" rx="12" fill="none" stroke="#8f101a" stroke-width="3"/>
+  <g fill="none" stroke="#e50914" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><rect x="126" y="155" width="108" height="82" rx="8"/><path d="m166 176 34 20-34 20z" fill="#e50914" stroke="none"/></g>
+  <text x="180" y="290" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">DEMBEFLIX</text>
+  <text x="180" y="326" fill="#aaa" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">Imagem indisponível</text>
+</svg>

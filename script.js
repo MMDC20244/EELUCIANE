@@ -7,7 +7,7 @@
         return `
             <div class="card">
     
-                <img src="${item.imagem}" alt="${item.titulo}">
+                <img src="${item.imagem}" onerror="this.onerror=null;this.src='poster-placeholder.svg';" alt="${item.titulo}">
     
                 <h3>${item.titulo}</h3>
     

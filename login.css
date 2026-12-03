@@ -271,3 +271,13 @@ body{
     display:none;
 
 }
+/* Ajustes dos formulários de acesso */
+.formEscondido { display: none !important; }
+#mensagemAuth { min-height: 22px; margin-top: 18px; line-height: 1.45; font-size: 14px; }
+.avisoAcesso { color: #999; font-size: 12px; line-height: 1.5; text-align: center; margin-top: 12px; }
+.botaoPrincipal:disabled { opacity: .65; cursor: wait; }
+@media (max-width: 520px) {
+  .topoLogin { padding: 22px; }
+  .areaLogin { padding: 18px; }
+  .caixaLogin { padding: 28px 22px; }
+}

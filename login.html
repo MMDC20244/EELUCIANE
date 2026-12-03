@@ -1,154 +1,61 @@
 <!DOCTYPE html>
-
 <html lang="pt-BR">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <title>CINEFIX - Entrar</title>
-
-    <!-- ALTERAÇÃO 21/08 - CSS DA PÁGINA DE LOGIN -->
-    <link rel="stylesheet" href="login.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>DEMBEFLIX - Entrar ou criar conta</title>
+  <link rel="stylesheet" href="login.css">
 </head>
-
-
 <body>
+  <header class="topoLogin">
+    <a href="login.html" class="logo">DEMBEFLIX</a>
+  </header>
 
+  <main class="areaLogin">
+    <section class="caixaLogin" aria-label="Acesso ao DEMBEFLIX">
+      <div class="opcoesLogin" role="tablist" aria-label="Tipo de acesso">
+        <button type="button" id="botaoEntrar" class="opcaoAtiva" role="tab" aria-selected="true">Entrar</button>
+        <button type="button" id="botaoCadastro" role="tab" aria-selected="false">Criar conta</button>
+      </div>
 
-    <!-- ========================================= -->
-    <!-- ALTERAÇÃO 21/08 - TOPO DA TELA DE LOGIN -->
-    <!-- ========================================= -->
+      <form id="formLogin" novalidate>
+        <h1>Bem-vindo de volta!</h1>
+        <p class="subtitulo">Entre com sua conta para assistir.</p>
 
-    <header class="topoLogin">
+        <label for="loginEmail">E-mail</label>
+        <input type="email" id="loginEmail" autocomplete="email" placeholder="Digite seu e-mail" required>
 
-        <a href="index.html" class="logo">
+        <label for="loginSenha">Senha</label>
+        <input type="password" id="loginSenha" autocomplete="current-password" placeholder="Digite sua senha" required>
 
-            DEMBEFLIX
+        <button type="submit" class="botaoPrincipal">Entrar</button>
+      </form>
 
-        </a>
+      <form id="formCadastro" class="formEscondido" novalidate>
+        <h1>Crie sua conta</h1>
+        <p class="subtitulo">O cadastro é obrigatório para acessar o catálogo.</p>
 
-    </header>
+        <label for="cadNome">Nome</label>
+        <input type="text" id="cadNome" autocomplete="name" placeholder="Como podemos chamar você?" maxlength="80" required>
 
+        <label for="cadEmail">E-mail</label>
+        <input type="email" id="cadEmail" autocomplete="email" placeholder="Digite seu e-mail" required>
 
+        <label for="cadSenha">Senha</label>
+        <input type="password" id="cadSenha" minlength="6" autocomplete="new-password" placeholder="Mínimo de 6 caracteres" required>
 
-    <!-- ============================================= -->
-    <!-- ALTERAÇÃO 21/08 - ÁREA DE LOGIN E CADASTRO -->
-    <!-- ============================================= -->
+        <label for="cadConfirmaSenha">Confirmar senha</label>
+        <input type="password" id="cadConfirmaSenha" minlength="6" autocomplete="new-password" placeholder="Digite a senha novamente" required>
 
-    <main class="areaLogin">
+        <button type="submit" class="botaoPrincipal">Criar minha conta</button>
+      </form>
 
+      <p id="mensagemAuth" role="status" aria-live="polite"></p>
+      <p class="avisoAcesso">É necessário ter uma conta e estar conectado para assistir.</p>
+    </section>
+  </main>
 
-        <div class="caixaLogin">
-
-
-            <!-- ALTERAÇÃO 21/08 - ESCOLHA LOGIN/CADASTRO -->
-
-            <div class="opcoesLogin">
-
-                <button
-                    id="botaoEntrar"
-                    class="opcaoAtiva"
-                >
-
-                    Entrar
-
-                </button>
-
-
-                <button id="botaoCadastro">
-
-                    Cadastre-se
-
-                </button>
-
-            </div>
-
-
-
-            <!-- ================================= -->
-            <!-- ALTERAÇÃO 21/08 - FORMULÁRIO LOGIN -->
-            <!-- ================================= -->
-
-            <form id="formLogin">
-
-                <h1>Entrar</h1>
-
-
-                <p class="subtitulo">
-
-                    Acesse o DEMBEFLIX para continuar.
-
-                </p>
-
-
-                <label>Email</label>
-
-
-                <input
-                    type="email" id="loginEmail" autocomplete="email"
-                    placeholder="Digite seu email"
-                    required
-                >
-
-
-                <label>Senha</label>
-                <input
-                    type="password"
-                    id="cadSenha"
-                    minlength="6"
-                    autocomplete="new-password"
-                    placeholder="Digite uma senha"
-                    required
-                >
-
-
-
-                <label>Confirmar senha</label>
-                <input
-                    type="password"
-                    id="cadConfirmaSenha"
-                    minlength="6"
-                    autocomplete="new-password"
-                    placeholder="Digite novamente"
-                    required
-                >
-
-
-
-                <button
-                    type="submit"
-                    class="botaoPrincipal"
-                >
-
-                    Criar conta
-
-                </button>
-
-
-            </form>
-
-
-        </div>
-
-
-    </main>
-
-
-
-    <p id="mensagemAuth" role="status" aria-live="polite"></p>
-
-    <!-- ALTERAÇÃO 21/08 - JAVASCRIPT DO LOGIN -->
-
-    <script type="module" src="login.js"></script>
-
-
+  <script type="module" src="login.js"></script>
 </body>
-
 </html>
