@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <title>DEMBEFLIX</title>
-  <style>
-    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:#080808;color:#fff;font-family:Arial,Helvetica,sans-serif;display:grid;place-items:center;text-align:center}.logo{color:#e50914;font-size:30px;font-weight:800;letter-spacing:2px}.msg{color:#aaa;margin-top:12px}
-  </style>
+  <meta name="robots" content="noindex, nofollow">
+  <title>DEMBEFLIX | Acesso</title>
+  <script type="module">
+    import { auth } from "./firebase-init.js";
+    import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+    onAuthStateChanged(auth, (user) => {
+      window.location.replace(user ? "catalogo.html" : "login.html");
+    });
+  </script>
 </head>
-<body>
-  <main>
-    <div class="logo">DEMBEFLIX</div>
-    <p class="msg">Verificando seu acesso...</p>
-  </main>
-  <script type="module" src="entrada.js"></script>
+<body style="margin:0;background:#090909;color:white;font-family:Arial,sans-serif;display:grid;min-height:100vh;place-items:center">
+  <p>Carregando DEMBEFLIX...</p>
 </body>
 </html>

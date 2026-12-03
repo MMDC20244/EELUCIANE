@@ -3,56 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <title>DEMBEFLIX - Entrar ou criar conta</title>
+  <meta name="theme-color" content="#090909">
+  <title>DEMBEFLIX | Acesso</title>
   <link rel="stylesheet" href="login.css">
 </head>
 <body>
   <header class="topoLogin">
-    <a href="login.html" class="logo">DEMBEFLIX</a>
+    <a href="index.html" class="logo" aria-label="DEMBEFLIX início">DEMBEFLIX</a>
   </header>
 
   <main class="areaLogin">
-    <section class="caixaLogin" aria-label="Acesso ao DEMBEFLIX">
+    <section class="caixaLogin" aria-labelledby="tituloAcesso">
       <div class="opcoesLogin" role="tablist" aria-label="Tipo de acesso">
-        <button type="button" id="botaoEntrar" class="opcaoAtiva" role="tab" aria-selected="true">Entrar</button>
-        <button type="button" id="botaoCadastro" role="tab" aria-selected="false">Criar conta</button>
+        <button id="botaoEntrar" class="opcaoAtiva" type="button" role="tab" aria-selected="true">Entrar</button>
+        <button id="botaoCadastro" type="button" role="tab" aria-selected="false">Criar conta</button>
       </div>
 
       <form id="formLogin" novalidate>
-        <h1>Bem-vindo de volta!</h1>
-        <p class="subtitulo">Entre com sua conta para assistir.</p>
-
+        <h1 id="tituloAcesso">Bem-vindo de volta!</h1>
+        <p class="subtitulo">Entre com sua conta para acessar o DEMBEFLIX.</p>
         <label for="loginEmail">E-mail</label>
-        <input type="email" id="loginEmail" autocomplete="email" placeholder="Digite seu e-mail" required>
-
+        <input id="loginEmail" name="email" type="email" autocomplete="email" placeholder="seuemail@exemplo.com" required>
         <label for="loginSenha">Senha</label>
-        <input type="password" id="loginSenha" autocomplete="current-password" placeholder="Digite sua senha" required>
-
-        <button type="submit" class="botaoPrincipal">Entrar</button>
+        <input id="loginSenha" name="senha" type="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+        <button class="botaoPrincipal" type="submit">Entrar</button>
+        <button id="botaoEsqueciSenha" class="botaoTexto" type="button">Esqueci minha senha</button>
       </form>
 
       <form id="formCadastro" class="formEscondido" novalidate>
         <h1>Crie sua conta</h1>
-        <p class="subtitulo">O cadastro é obrigatório para acessar o catálogo.</p>
-
+        <p class="subtitulo">O cadastro é obrigatório para assistir aos filmes e séries.</p>
         <label for="cadNome">Nome</label>
-        <input type="text" id="cadNome" autocomplete="name" placeholder="Como podemos chamar você?" maxlength="80" required>
-
+        <input id="cadNome" name="nome" type="text" autocomplete="name" placeholder="Como podemos chamar você?" maxlength="80" required>
         <label for="cadEmail">E-mail</label>
-        <input type="email" id="cadEmail" autocomplete="email" placeholder="Digite seu e-mail" required>
-
+        <input id="cadEmail" name="email" type="email" autocomplete="email" placeholder="seuemail@exemplo.com" required>
         <label for="cadSenha">Senha</label>
-        <input type="password" id="cadSenha" minlength="6" autocomplete="new-password" placeholder="Mínimo de 6 caracteres" required>
-
+        <input id="cadSenha" name="senha" type="password" autocomplete="new-password" minlength="6" placeholder="Mínimo de 6 caracteres" required>
         <label for="cadConfirmaSenha">Confirmar senha</label>
-        <input type="password" id="cadConfirmaSenha" minlength="6" autocomplete="new-password" placeholder="Digite a senha novamente" required>
-
-        <button type="submit" class="botaoPrincipal">Criar minha conta</button>
+        <input id="cadConfirmaSenha" name="confirmaSenha" type="password" autocomplete="new-password" minlength="6" placeholder="Digite a senha novamente" required>
+        <button class="botaoPrincipal" type="submit">Criar conta e acessar</button>
       </form>
-
-      <p id="mensagemAuth" role="status" aria-live="polite"></p>
-      <p class="avisoAcesso">É necessário ter uma conta e estar conectado para assistir.</p>
+      <p id="mensagemAuth" class="mensagemAuth" role="status" aria-live="polite"></p>
+      <p class="avisoAcesso">O acesso ao catálogo é exclusivo para usuários cadastrados e autenticados.</p>
     </section>
   </main>
 

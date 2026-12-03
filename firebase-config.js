@@ -1,7 +1,5 @@
-// Configuração do aplicativo Web DEMBEFLIX
-// Firebase Console > Configurações do projeto > Seus aplicativos
 export const firebaseConfig = {
-  apiKey: "AIzaSyA3yKfUfulxHLwKWHixKao7sP3T32Dc6Sc",
+  apiKey: "AIzaSyA3yKfUfu1xHlwKWHiXKao7sP3T32Dc0Sc",
   authDomain: "dembeflix.firebaseapp.com",
   projectId: "dembeflix",
   storageBucket: "dembeflix.firebasestorage.app",
